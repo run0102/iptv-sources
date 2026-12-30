@@ -3,7 +3,7 @@
 ![channels](https://img.shields.io/badge/channels-53-blue)
 ![lines](https://img.shields.io/badge/lines-53-green)
 ![format](https://img.shields.io/badge/format-m3u-purple)
-![updated](https://img.shields.io/badge/updated-2026--12--12-orange)
+![updated](https://img.shields.io/badge/updated-2026--12--30-orange)
 
 面向 myTV 的电信 IPTV 组播订阅源。频道与分类沿用家庭电视原有 m3u，线路经过低并发测速后择优，每个频道只保留一条当前最优线路。
 
@@ -19,13 +19,13 @@ https://raw.githubusercontent.com/run0102/iptv-sources/main/iptv_merged_20261212
 
 | 项目 | 值 |
 | --- | --- |
-| 数据版本 | 2026-12-12 |
+| 数据版本 | 2026-12-30 |
 | 分组 | 3（央视频道 17 / 卫视频道 35 / 浙江 1） |
 | 频道 | 53 |
 | 线路 | 53（每频道 1 条） |
 | 线路类型 | 纯组播（`rtp/239.x.x.x`） |
 | 订阅格式 | myTV 远程源，`m3u` |
-| 已知例外 | 康巴卫视当前测得 0 字节，保留原线路待恢复 |
+| 已知例外 | 无固定失效频道；代理偶发超时，播放器会自动重试 |
 
 ## 快速开始
 
